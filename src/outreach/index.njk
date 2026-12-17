@@ -56,7 +56,20 @@ nav: outreach
                     </button>
                 </div>
                 <script>
+                    var touchOnly = window.matchMedia && window.matchMedia('(hover: none) and (pointer: coarse)').matches;
                     document.querySelectorAll('.video-play').forEach(function (b) {
+                        if (touchOnly) {
+                            // Phones and tablets: a plain link, so the video opens in YouTube itself.
+                            var a = document.createElement('a');
+                            a.className = b.className;
+                            a.href = 'https://www.youtube.com/watch?v=' + b.dataset.video;
+                            a.target = '_blank';
+                            a.rel = 'noopener';
+                            a.setAttribute('aria-label', b.getAttribute('aria-label') + ' (opens YouTube)');
+                            while (b.firstChild) { a.appendChild(b.firstChild); }
+                            b.parentNode.replaceChild(a, b);
+                            return;
+                        }
                         b.addEventListener('click', function () {
                             var f = document.createElement('iframe');
                             f.src = 'https://www.youtube.com/embed/' + b.dataset.video + '?autoplay=1';
