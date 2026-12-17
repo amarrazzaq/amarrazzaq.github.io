@@ -43,26 +43,7 @@ nav: outreach
     <main class="main-content single-column">
         <div class="content-section">
             <h1 class="page-title">Outreach</h1>
-            <p class="page-lead">Talks, forums and engagement beyond academic publishing.</p>
-
-            <section class="talks">
-                <h2 class="section-title">Talks</h2>
-{%- macro talk(t, year) %}
-                    <li>{% if t.keynote %}<em>Keynote:</em> {% endif %}“{{ t.title }}.”{% if t.with %} With {{ t.with }}.{% endif %} <span class="talk-venue">{{ t.venue }}, {{ t.month }} {{ year }}.</span></li>
-{%- endmacro %}
-{%- if talks.forthcoming | length %}
-                <h3 class="year-header">Forthcoming</h3>
-                <ul class="talk-list">
-{%- for t in talks.forthcoming %}{{ talk(t, t.year) }}{% endfor %}
-                </ul>
-{%- endif %}
-{%- for y in talks.years %}
-                <h3 class="year-header">{{ y.year }}</h3>
-                <ul class="talk-list">
-{%- for t in y.talks %}{{ talk(t, y.year) }}{% endfor %}
-                </ul>
-{%- endfor %}
-            </section>
+            <p class="page-lead">Media, talks and engagement beyond academic publishing.</p>
 
             <section>
                 <h2 class="section-title">Selected media</h2>
@@ -87,6 +68,25 @@ nav: outreach
                         });
                     });
                 </script>
+            </section>
+
+            <section class="talks">
+                <h2 class="section-title">Talks</h2>
+{%- macro talk(t, year) %}
+                    <li>{% if t.keynote %}<em>Keynote:</em> {% endif %}“{{ t.title }}.”{% if t.with %} With {{ t.with }}.{% endif %} <span class="talk-venue">{{ t.venue }}, {{ t.month }} {{ year }}.</span></li>
+{%- endmacro %}
+{%- if talks.forthcoming | length %}
+                <h3 class="year-header">Forthcoming</h3>
+                <ul class="talk-list">
+{%- for t in talks.forthcoming %}{{ talk(t, t.year) }}{% endfor %}
+                </ul>
+{%- endif %}
+{%- for y in talks.years %}
+                <h3 class="year-header">{{ y.year }}</h3>
+                <ul class="talk-list">
+{%- for t in y.talks %}{{ talk(t, y.year) }}{% endfor %}
+                </ul>
+{%- endfor %}
             </section>
 
             <section>
