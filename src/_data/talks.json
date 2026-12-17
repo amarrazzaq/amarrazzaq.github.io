@@ -1,24 +1,28 @@
 {
-  "forthcoming": [
-    {
-      "year": 2026,
-      "month": "November",
-      "title": "Governance Capacity and the Basic-to-Safe WASH Gap: Environmental Health Implications from 118 Countries, 2015–2024",
-      "venue": "The 16th International Conference on Environmental Pollution and Public Health (EPPH 2026), Kunming, China",
-      "keynote": true
-    },
-    {
-      "year": 2026,
-      "month": "November",
-      "title": "Integrating Groundwater Markets into Water Conservancy Strategies: Pathways for Sustainable Management and Agricultural Resilience",
-      "venue": "The 6th International Conference on Water Conservancy, Hydropower and Building Engineering (WCHBE 2026), Wuhan, China (online)",
-      "keynote": true
-    }
-  ],
+  "forthcoming": [],
   "years": [
     {
       "year": 2026,
       "talks": [
+        {
+          "month": "December",
+          "title": "Closing the Rural-Urban Divide in Safely Managed Drinking Water",
+          "venue": "The 9th International Symposium on Water Resource and Environmental Management (WREM 2026), Shanghai, China",
+          "keynote": false,
+          "with": "Yewang Zhou"
+        },
+        {
+          "month": "November",
+          "title": "Governance Capacity and the Basic-to-Safe WASH Gap: Environmental Health Implications from 118 Countries, 2015–2024",
+          "venue": "The 16th International Conference on Environmental Pollution and Public Health (EPPH 2026), Kunming, China",
+          "keynote": true
+        },
+        {
+          "month": "November",
+          "title": "Integrating Groundwater Markets into Water Conservancy Strategies: Pathways for Sustainable Management and Agricultural Resilience",
+          "venue": "The 6th International Conference on Water Conservancy, Hydropower and Building Engineering (WCHBE 2026), Wuhan, China (online)",
+          "keynote": true
+        },
         {
           "month": "November",
           "title": "Green Transition and Food Security in Sri Lanka: Pathways for Cooperation with China",
