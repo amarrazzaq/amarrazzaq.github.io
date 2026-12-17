@@ -96,6 +96,7 @@ section { margin-bottom: 40px; }
 .card-content p { margin: 0; }
 
 /* ---------- Services ---------- */
+.enquiry { margin-top: 14px; }
 .service-list li { padding: 7px 0; border-top: 1px solid var(--rule); line-height: 1.5; }
 .review-list li { padding: 10px 0; border-top: 1px solid var(--rule); line-height: 1.55; }
 .review-list .field { font: 600 .78rem var(--sans); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-right: 8px; }
