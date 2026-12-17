@@ -84,10 +84,11 @@ section { margin-bottom: 40px; }
 .media-title { margin: 0 0 2px; font-size: .98rem; }
 .video-frame { position: relative; max-width: 560px; aspect-ratio: 16 / 9; margin: 10px 0 0; }
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.video-play { position: absolute; inset: 0; width: 100%; height: 100%; border: 1px solid var(--rule); background: var(--soft); color: inherit; font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
-.video-play:hover, .video-play:focus-visible { background: var(--rule); }
-.play-mark { width: 0; height: 0; border-left: 22px solid currentColor; border-top: 14px solid transparent; border-bottom: 14px solid transparent; opacity: .7; }
-.play-text { font-size: .85rem; color: var(--muted); }
+.video-play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 1px solid var(--rule); background: var(--soft); cursor: pointer; overflow: hidden; }
+.video-play img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.play-mark { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(0, 0, 0, .62); transition: background .15s; }
+.play-mark::after { content: ""; position: absolute; left: 26px; top: 20px; border-left: 18px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+.video-play:hover .play-mark, .video-play:focus-visible .play-mark { background: rgba(0, 0, 0, .82); }
 .engagement li { padding: 8px 0; border-top: 1px solid var(--rule); font-size: 1rem; }
 .outreach-card, .service-card, .experience-card { padding: 14px 0; border-top: 1px solid var(--rule); }
 .card-header { display: flex; align-items: baseline; gap: 12px; }
